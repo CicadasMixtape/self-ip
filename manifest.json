@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Self-IP",
+  "version": "1.1",
+  "permissions": ["scripting"],
+  "action": {
+    "default_popup": "popup/index.html",
+    "default_title": "Self-IP"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "me@owulation.xyz",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  }
+}
